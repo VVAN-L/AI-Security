@@ -1,0 +1,7 @@
+﻿文件名,来源,版本,角色,行数,不同记录数,非法行数,末行LF检查,哈希(SHA256),重跑哈希(SHA256),验收状态,未完成项与负责人
+train_000webhost.txt,000webhost,待核验(MAYA本地副本),train,1000000,895419,0,True,b427b8d41de65686e8b6dbdc53b0afafd227f65da16747dc7f569c9f44d25acd,b427b8d41de65686e8b6dbdc53b0afafd227f65da16747dc7f569c9f44d25acd,PASS,源副本出处/版本/获取日期待核验(负责人: A岗)
+train_rockyou.txt,RockYou,待核验(MAYA本地副本),train,1000000,704597,0,True,2d27e11d1c59a0541cdd14ab11a3ad6b55dae7c925be10bd70ad5d520d593a7a,2d27e11d1c59a0541cdd14ab11a3ad6b55dae7c925be10bd70ad5d520d593a7a,PASS,源副本出处/版本/获取日期待核验(负责人: A岗)
+test_libero.txt,Libero,待核验(MAYA本地副本),test,100000,100000,0,True,479c7c31489023a9ffb5b14871c637584dddbd26c098334e9794f561dba742dc,479c7c31489023a9ffb5b14871c637584dddbd26c098334e9794f561dba742dc,PASS,源副本出处/版本/获取日期待核验(负责人: A岗)
+test_taobao.txt,Taobao,待核验(MAYA本地副本),test,100000,100000,0,True,8aaa8ed3816dee981b542b6f31c734460950a54b18fd6b0c42450fa297b35b15,8aaa8ed3816dee981b542b6f31c734460950a54b18fd6b0c42450fa297b35b15,PASS,源副本出处/版本/获取日期待核验(负责人: A岗)
+test_000webhost.txt,000webhost,待核验(MAYA本地副本),test,100000,100000,0,True,3308dcc79b20452971e1216beada92b574254275122655395c97fc02fa7e9505,3308dcc79b20452971e1216beada92b574254275122655395c97fc02fa7e9505,PASS,源副本出处/版本/获取日期待核验(负责人: A岗)
+test_rockyou.txt,RockYou,待核验(MAYA本地副本),test,100000,100000,0,True,9bdde3709768267c766a339bd9fdc684569105697d3c920df0852db153773a2a,9bdde3709768267c766a339bd9fdc684569105697d3c920df0852db153773a2a,PASS,源副本出处/版本/获取日期待核验(负责人: A岗)

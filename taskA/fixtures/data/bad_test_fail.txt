@@ -1,0 +1,6 @@
+dup_case
+dup_case
+ leading_space
+trailing_space 
+中文非法字符
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa

@@ -1,0 +1,5 @@
+site,raw_rows,retained_rows,discarded_rows,retained_percent,first_reason_non_ascii,first_reason_length,first_reason_email_or_hash,first_reason_empty_or_control,course_status,evidence
+rockyou,32602874,32547037,55837,99.83,17687,10350,27792,8,pending,组员回传清洗日志
+000webhost,15270702,15227371,43331,99.72,15375,5106,19606,3244,pending,组员回传清洗日志
+taobao,7492029,7480240,11789,99.84,2,11546,241,0,pending,组员回传清洗日志
+libero,667635,666820,815,99.88,331,26,458,0,pending,组员回传清洗日志

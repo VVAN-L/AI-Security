@@ -1,0 +1,9 @@
+scenario_id,train_site,test_site,train_file,test_file,same_site,fixture_denominator,formal_denominator,d_review_status,d_review_date,d_review_notes
+1,RockYou,RockYou,train_rockyou.txt,test_rockyou.txt,true,4,100000,pending,,
+2,RockYou,000webhost,train_rockyou.txt,test_000webhost.txt,false,4,100000,pending,,
+3,RockYou,Taobao,train_rockyou.txt,test_taobao.txt,false,4,100000,pending,,
+4,RockYou,Libero,train_rockyou.txt,test_libero.txt,false,4,100000,pending,,
+5,000webhost,RockYou,train_000webhost.txt,test_rockyou.txt,false,4,100000,pending,,
+6,000webhost,000webhost,train_000webhost.txt,test_000webhost.txt,true,4,100000,pending,,
+7,000webhost,Taobao,train_000webhost.txt,test_taobao.txt,false,4,100000,pending,,
+8,000webhost,Libero,train_000webhost.txt,test_libero.txt,false,4,100000,pending,,
