@@ -1,0 +1,21 @@
+{
+  "version": "V0",
+  "name": "standard-pcfg-v0",
+  "classes": {
+    "L": "A-Za-z",
+    "D": "0-9",
+    "S": "other printable ASCII 0x20-0x7E"
+  },
+  "min_len": 1,
+  "max_len": 32,
+  "order": "logp_desc_then_password_ascii_asc",
+  "smoothing": "none",
+  "pruning": "none",
+  "dedup": "none",
+  "train": {
+    "count_unit": "line",
+    "include_duplicates": true
+  },
+  "budget": 100000000,
+  "checkpoints": [1000000, 10000000, 100000000]
+}
