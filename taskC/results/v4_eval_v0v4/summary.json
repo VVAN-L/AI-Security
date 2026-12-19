@@ -1,0 +1,44 @@
+[
+  {
+    "version": "V0",
+    "budget": 1000000,
+    "scenarios": 8,
+    "mean_success_rate": 2.2855,
+    "status": "covered"
+  },
+  {
+    "version": "V0",
+    "budget": 10000000,
+    "scenarios": 8,
+    "mean_success_rate": 6.571625,
+    "status": "covered"
+  },
+  {
+    "version": "V0",
+    "budget": 100000000,
+    "scenarios": 8,
+    "mean_success_rate": 12.0115,
+    "status": "covered"
+  },
+  {
+    "version": "V4",
+    "budget": 1000000,
+    "scenarios": 8,
+    "mean_success_rate": 3.3155,
+    "status": "covered"
+  },
+  {
+    "version": "V4",
+    "budget": 10000000,
+    "scenarios": 8,
+    "mean_success_rate": 9.17075,
+    "status": "covered"
+  },
+  {
+    "version": "V4",
+    "budget": 100000000,
+    "scenarios": 8,
+    "mean_success_rate": 17.525375,
+    "status": "covered"
+  }
+]

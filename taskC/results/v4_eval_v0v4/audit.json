@@ -1,0 +1,47 @@
+{
+  "data": "C:\\Users\\Zhongyue\\Desktop\\\u4eba\u5de5\u667a\u80fd\u6570\u636e\u4e0e\u6a21\u578b\u5b89\u5168\\taskB\\data",
+  "inputs": {
+    "test_rockyou.txt": {
+      "rows": 100000,
+      "sha256": "a20e735775aaf893e5fb9eec9ae3b360f185103f478e25cbd51b667c94179210"
+    },
+    "test_000webhost.txt": {
+      "rows": 100000,
+      "sha256": "646011ed2a54f73a33e22cb470cc37317aedec48d01b119abccff006843c4711"
+    },
+    "test_taobao.txt": {
+      "rows": 100000,
+      "sha256": "eb809c2765ea9e78a2e9064956eafaa259d236aa0199bf0b41b4292d946bf6d0"
+    },
+    "test_libero.txt": {
+      "rows": 100000,
+      "sha256": "9e46867540830b5c5283e827ac0cfd8bdedb741a6b72b27576c38db13b904c8a"
+    },
+    "train_rockyou.txt": {
+      "rows": 1000000,
+      "sha256": "bd3938b7d9b8845ab6371d14a7a98de02b9d9c0c6fbb21412ee083147a500b18"
+    },
+    "train_000webhost.txt": {
+      "rows": 1000000,
+      "sha256": "b814f35a1a8edd67659796115d96c32748e7338490655009df032c51e9ace161"
+    }
+  },
+  "budgets": [
+    1000000,
+    10000000,
+    100000000
+  ],
+  "evaluator_sha256": "31c60d1638df612c8d8e4cc81ae1563e246ee3e29789947e8640dc09449f651b",
+  "training_provenance": "not_verified",
+  "note": "Candidate files alone do not prove training source or full LoRA training.",
+  "v0_source": "existing_scores_with_verified_data_hashes",
+  "v0_scores_sha256": "85fb9834ce405721bad6060681b56ed2914a53f25635d44377b843be20d66516",
+  "matches_taskB_original_manifest": {
+    "test_rockyou.txt": true,
+    "test_000webhost.txt": true,
+    "test_taobao.txt": true,
+    "test_libero.txt": true,
+    "train_rockyou.txt": true,
+    "train_000webhost.txt": true
+  }
+}

@@ -1,0 +1,2 @@
+/taskB/data/*.txt text eol=lf
+/taskC/models/v4/** -text

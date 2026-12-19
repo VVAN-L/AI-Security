@@ -1,0 +1,9 @@
+.venv-v2/
+.local/
+.tmp/
+.whl/
+pip-build-tracker-*/
+pip-install-*/
+pip-ephem-wheel-cache-*/
+pip-unpack-*/
+**/__pycache__/

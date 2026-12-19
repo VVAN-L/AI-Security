@@ -1,0 +1,17 @@
+--- a/lib_guesser/cracking_session.py
++++ b/lib_guesser/cracking_session.py
+@@ -203,7 +203,13 @@
+     --Simply check user_input_char to see if it is not none
+     """
+     while True:
+-        user_input = input()
++        try:
++            user_input = input()
++        except EOFError:
++            # stdin is closed/redirected (non-interactive runs): keep the
++            # status thread alive instead of taking the whole run down with it.
++            time.sleep(0.5)
++            continue
+ 
+         # If the main thread died before this is killed off it will throw
+         # an error, so check to make sure it is alive before printing items
