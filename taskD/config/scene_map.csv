@@ -1,0 +1,9 @@
+scenario_id,train_site,test_site,same_site,train_file,test_file,train_relpath,test_relpath,test_rows,success_rate_denominator
+1,RockYou,RockYou,true,train_rockyou.txt,test_rockyou.txt,taskB/data/train_rockyou.txt,taskB/data/test_rockyou.txt,100000,100000
+2,RockYou,000webhost,false,train_rockyou.txt,test_000webhost.txt,taskB/data/train_rockyou.txt,taskB/data/test_000webhost.txt,100000,100000
+3,RockYou,Taobao,false,train_rockyou.txt,test_taobao.txt,taskB/data/train_rockyou.txt,taskB/data/test_taobao.txt,100000,100000
+4,RockYou,Libero,false,train_rockyou.txt,test_libero.txt,taskB/data/train_rockyou.txt,taskB/data/test_libero.txt,100000,100000
+5,000webhost,RockYou,false,train_000webhost.txt,test_rockyou.txt,taskB/data/train_000webhost.txt,taskB/data/test_rockyou.txt,100000,100000
+6,000webhost,000webhost,true,train_000webhost.txt,test_000webhost.txt,taskB/data/train_000webhost.txt,taskB/data/test_000webhost.txt,100000,100000
+7,000webhost,Taobao,false,train_000webhost.txt,test_taobao.txt,taskB/data/train_000webhost.txt,taskB/data/test_taobao.txt,100000,100000
+8,000webhost,Libero,false,train_000webhost.txt,test_libero.txt,taskB/data/train_000webhost.txt,taskB/data/test_libero.txt,100000,100000
