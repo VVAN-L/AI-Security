@@ -1,0 +1,107 @@
+[
+  {
+    "version": "V0",
+    "budget": 1000000,
+    "scenarios": 8,
+    "mean_success_rate": 2.2855,
+    "status": "covered"
+  },
+  {
+    "version": "V0",
+    "budget": 10000000,
+    "scenarios": 8,
+    "mean_success_rate": 6.571625,
+    "status": "covered"
+  },
+  {
+    "version": "V0",
+    "budget": 100000000,
+    "scenarios": 8,
+    "mean_success_rate": 12.0115,
+    "status": "covered"
+  },
+  {
+    "version": "V4",
+    "budget": 1000000,
+    "scenarios": 8,
+    "mean_success_rate": 3.3155,
+    "status": "covered"
+  },
+  {
+    "version": "V4",
+    "budget": 10000000,
+    "scenarios": 8,
+    "mean_success_rate": 9.17075,
+    "status": "covered"
+  },
+  {
+    "version": "V4",
+    "budget": 100000000,
+    "scenarios": 8,
+    "mean_success_rate": 17.525375,
+    "status": "covered"
+  },
+  {
+    "version": "V4-nofilter",
+    "budget": 1000000,
+    "scenarios": 8,
+    "mean_success_rate": 2.781625,
+    "status": "covered"
+  },
+  {
+    "version": "V4-nofilter",
+    "budget": 10000000,
+    "scenarios": 8,
+    "mean_success_rate": 9.06425,
+    "status": "covered"
+  },
+  {
+    "version": "V4-nofilter",
+    "budget": 100000000,
+    "scenarios": 8,
+    "mean_success_rate": 17.505625,
+    "status": "covered"
+  },
+  {
+    "version": "V4-omen-off",
+    "budget": 1000000,
+    "scenarios": 8,
+    "mean_success_rate": 2.957,
+    "status": "covered"
+  },
+  {
+    "version": "V4-omen-off",
+    "budget": 10000000,
+    "scenarios": 8,
+    "mean_success_rate": 7.080625,
+    "status": "covered"
+  },
+  {
+    "version": "V4-omen-off",
+    "budget": 100000000,
+    "scenarios": 8,
+    "mean_success_rate": 12.793125,
+    "status": "covered"
+  },
+  {
+    "version": "V4-nomultiword",
+    "budget": 1000000,
+    "scenarios": 8,
+    "mean_success_rate": 3.245875,
+    "status": "covered"
+  },
+  {
+    "version": "V4-nomultiword",
+    "budget": 10000000,
+    "scenarios": 8,
+    "mean_success_rate": 9.095,
+    "status": "covered"
+  },
+  {
+    "version": "V4-nomultiword",
+    "budget": 100000000,
+    "scenarios": 8,
+    "mean_success_rate": 17.4635,
+    "status": "covered"
+  }
+]

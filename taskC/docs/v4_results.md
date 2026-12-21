@@ -104,6 +104,30 @@ V1（轻量规则源，@1e7 +0.19pt）、V2（0.5B LLM，@1e7 +0.04pt 且 @1e6 �
 （holdout RY→RY @1e6 17.09% vs 官方 test 4.80%）。**绝对数值不能当测试分**，只用于比较不同 coverage 的
 相对优劣。
 
+## 9. V4 消融（2026-12-21，事后分析，不参与选参）
+
+为解释 V4 的增益来源，做了三个"只改一处"的消融；其余设置与 V4 完全相同（taskB 两个训练文件、
+coverage=0.6（除 omen-off）、1.2 亿原始猜测、valid→去重→P0 过滤（除 nofilter））。三个消融都是**事后**
+做的，只用于分析，不用于 V4 的参数选择（V4 的 coverage 由 §5 的 holdout 选定）。
+
+| 版本 | 唯一改动 | @1e6 | @1e7 | @1e8 |
+|---|---:|---:|---:|---:|
+| V4 | — | 3.3155 | 9.1708 | 17.5254 |
+| V4-nofilter | `build_v4.py --no-filter`（跳过 P0 训练词表过滤） | 2.7816 | 9.0643 | 17.5056 |
+| V4-omen-off | trainer `coverage=1.0`（不加 OMEN 的 M 基结构） | 2.9570 | 7.0806 | 12.7931 |
+| V4-nomultiword | 关闭训练期 multiword 切分 | 3.2459 | 9.0950 | 17.4635 |
+
+- **OMEN 贡献最大**：关闭后 @1e7 **−2.09pt**、@1e8 −4.73pt（与 §5 holdout 上看到的 −2.75pt 方向一致）。
+- **P0 训练词表过滤**：@1e6 −0.53pt、@1e7 −0.11pt、@1e8 −0.02pt——与 V3 相对 V0 的 +0.51/+0.09/+0.02 基本对称。
+- **multiword**：@1e7 −0.08pt、@1e8 −0.06pt（数据里多词口令不算多，贡献小但为正）。
+- 粗略归因（@1e7）：V0→V4 共 +2.60pt ≈ OMEN 2.09 + 过滤 0.11 + multiword 0.08 + 其余
+  （keyboard / year / context / 大小写 mask / grammar 等）0.32。
+- 候选文件同样不进 git（`.local/v2b/merged/V4-*_{site}.txt`）；评测输出在
+  `taskC/results/v4_ablation_eval/`；交接表 `taskC/results/v4_ablation_scores.csv`
+  （120 行 = 5 版本 × 8 场景 × 3 档）。
+- 复现：`taskC/src/v4_ablation.py --ablation {nofilter,omen-off,nomultiword} --site {rockyou,000webhost}`；
+  nomultiword 的补丁见 `src/patches/pcfg_cracker_nomultiword.patch`。
+
 ## 6. 交付物与交接
 
 | 路径 | 内容 |
@@ -116,6 +140,9 @@ V1（轻量规则源，@1e7 +0.19pt）、V2（0.5B LLM，@1e7 +0.04pt 且 @1e6 �
 | `taskC/src/compare.py`、`test_compare.py` | 评测器与单测（`--versions V0 V4`） |
 | `taskC/src/v4_pipeline.py`、`build_v4.py` | 训练/生成驱动、候选后处理 |
 | `taskC/src/patches/pcfg_cracker_keypress_eof.patch` | 对上游的唯一改动 |
+| `taskC/results/v4_ablation_eval/` | V4 消融的 compare 输出（V0/V4/3 个消融） |
+| `taskC/results/v4_ablation_scores.csv` | 消融交接表（120 行 = 5 版本 × 8 场景 × 3 档） |
+| `taskC/src/v4_ablation.py`、`patches/pcfg_cracker_nomultiword.patch` | 消融驱动与 multiword 关闭补丁 |
 
 **候选文件（`V4_rockyou.txt` 941.7MB、`V4_000webhost.txt` 1096.5MB）不进 git**：它们是评测的输入
 序列（一行一个猜测），单文件 > GitHub 的 100MB 上限。需要复算时用 `compare.py` 对本地这两份文件重跑即可。

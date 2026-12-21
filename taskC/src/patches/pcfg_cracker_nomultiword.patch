@@ -1,0 +1,11 @@
+--- a/lib_trainer/detection_rules/multiword_detector.py
++++ b/lib_trainer/detection_rules/multiword_detector.py
+@@ -204,6 +204,8 @@
+             [base1, base2, ...] if parsing was found
+ 
+         """
++        # [V4 ablation: no-multiword] disable word splitting
++        return None
+ 
+         # Stop looking for multiwords if there is not enough letters left
+         # to create a second base word

@@ -25,6 +25,8 @@ def main():
     ap.add_argument('--raw', type=Path, required=True)
     ap.add_argument('--out', type=Path, required=True)
     ap.add_argument('--data', type=Path, default=ROOT / 'taskB' / 'data')
+    ap.add_argument('--no-filter', action='store_true',
+                    help='skip the P0 train-vocab filter (ablation V4-nofilter)')
     args = ap.parse_args()
 
     train = set()
@@ -47,7 +49,7 @@ def main():
                 dup += 1
                 continue
             seen.add(pw)
-            if pw in train:
+            if pw in train and not args.no_filter:
                 filtered += 1
                 continue
             fo.write(pw.decode('ascii') + '\n')

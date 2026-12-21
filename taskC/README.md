@@ -16,6 +16,10 @@
 详细的方法、逐场景表、coverage holdout 调参、局限与复现步骤见 **[docs/v4_results.md](docs/v4_results.md)**。
 V1–V3 是中间探索（增益不理想，不进入最终提交，只在 `config/experiment_registry.md` 留有过程记录）。
 
+V4 的三个消融（事后分析，用于解释增益来源）：
+`V4-nofilter` @1e7 9.0643、`V4-omen-off` @1e7 7.0806、`V4-nomultiword` @1e7 9.0950（V4 为 9.1708）；
+详见 `docs/v4_results.md` §9。
+
 ## 目录
 
 | 路径 | 内容 |
@@ -26,10 +30,13 @@ V1–V3 是中间探索（增益不理想，不进入最终提交，只在 `conf
 | `results/v4_eval_v0v4/` | compare.py 输出（scores.csv / summary.json / comparison.csv / audit.json / scan.json） |
 | `results/v4_handoff/scores.csv` | 给 D 的交接表（`version, config_hash, train_site, test_site, scenario_id, budget, actual_guesses, hits, status, success_rate`） |
 | `results/v4_resources.csv` | 资源记录（训练/生成耗时、重复率、过滤量等） |
+| `results/v4_ablation_eval/`、`results/v4_ablation_scores.csv` | V4 三个消融的评测结果（120 行交接表） |
 | `src/compare.py`、`src/test_compare.py` | 评测器（`--versions V0 V4`）与单测 |
 | `src/v4_pipeline.py` | V4 训练+生成驱动（调用 pcfg_cracker 的 trainer/guesser） |
 | `src/build_v4.py` | V4 候选后处理（空行→valid→去重→P0 训练词表过滤） |
+| `src/v4_ablation.py` | 消融驱动（nofilter / omen-off / nomultiword） |
 | `src/patches/pcfg_cracker_keypress_eof.patch` | 对上游的唯一改动（非交互运行时的 EOF 处理） |
+| `src/patches/pcfg_cracker_nomultiword.patch` | 消融用：关闭多词切分的补丁 |
 | `config/v4_config.json` | V4 配置（config_hash `3669a4542477741c`） |
 | `config/experiment_registry.md` | 实验登记（含 V1–V3 过程记录） |
 

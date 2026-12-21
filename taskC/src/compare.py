@@ -59,7 +59,9 @@ def main():
     ap.add_argument('--guesses',type=Path,required=True)
     ap.add_argument('--data',type=Path,default=DATA)
     ap.add_argument('--out',type=Path)
-    ap.add_argument('--versions',nargs='+',choices=['V0','V1','V2','V3','V4'],default=['V0','V1','V2'])
+    ap.add_argument('--versions',nargs='+',choices=['V0','V1','V2','V3','V4',
+                                                    'V4-nofilter','V4-omen-off','V4-nomultiword'],
+                    default=['V0','V1','V2'])
     ap.add_argument('--budgets',nargs='+',type=int,default=BUDGETS)
     args=ap.parse_args()
     if any(b<=0 for b in args.budgets):
